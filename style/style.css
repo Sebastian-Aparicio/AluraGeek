@@ -1,0 +1,215 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Fondo moderno */
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  padding: 1.5rem;
+  text-align: center;
+  background-color: rgba(0,0,0,0.6);
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+/* Contenedor principal horizontal */
+.container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  align-items: flex-start;
+}
+
+/* Sección de productos */
+.content__products {
+  flex: 2;
+  background-color: rgba(0,0,0,0.5);
+  padding: 1rem;
+  border-radius: 10px;
+  height: 600px; /* ajustable */
+  overflow-y: auto;
+}
+
+.title__products {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+/* Scroll moderno */
+.scrollable::-webkit-scrollbar {
+  width: 10px;
+}
+.scrollable::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 10px;
+}
+.scrollable::-webkit-scrollbar-thumb {
+  background: #ff4c4c;
+  border-radius: 10px;
+}
+
+/* Grid de cards */
+#products-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+/* Tarjetas negras */
+.product__card {
+  background-color: #000;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product__card img {
+  width: 200px;
+  height: 150px;
+  object-fit: contain; /* Cambiado de cover a contain */
+  background-color: #000; /* Mantiene fondo negro */
+  padding: 5px; /* Opcional: espacio alrededor de la imagen */
+}
+
+
+.product__card .info {
+  padding: 0.8rem;
+}
+
+.product__card h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.product__card p {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #ff4c4c;
+}
+
+/* Botones de card */
+.card-buttons {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.card-buttons button {
+  padding: 0.3rem 0.6rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.card-buttons .edit {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.card-buttons .delete {
+  background-color: #f44336;
+  color: #fff;
+}
+
+.card-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+/* Formulario moderno */
+.form {
+  flex: 1;
+  background-color: rgba(0,0,0,0.8);
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.form h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form input[type="text"],
+.form input[type="number"],
+.form input[type="file"] {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.buttons button {
+  flex: 1;
+  padding: 0.8rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.buttons button[type="submit"] {
+  background-color: #ff4c4c;
+  color: #fff;
+}
+
+.buttons button[type="submit"]:hover {
+  background-color: #e04040;
+  transform: translateY(-2px);
+}
+
+.buttons button[type="button"] {
+  background-color: #555;
+  color: #fff;
+}
+
+.buttons button[type="button"]:hover {
+  background-color: #777;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media(max-width: 900px){
+  .container {
+    flex-direction: column;
+  }
+
+  .content__products, .form {
+    width: 100%;
+  }
+}
